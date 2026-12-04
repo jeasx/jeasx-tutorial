@@ -1,6 +1,6 @@
 import "@fastify/cookie";
 import type { FastifyReply, FastifyRequest } from "fastify";
-import "jeasx/serverless";
+import "jeasx";
 
 type RouteProps = {
   request?: FastifyRequest;
