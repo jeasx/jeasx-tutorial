@@ -10,10 +10,16 @@ export default function Layout({ title, children }) {
       <html lang="en">
         <head>
           <meta charset="utf-8" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <meta name="viewport" content="width=device-width" />
           <title>{title} | Reading List</title>
-          <link rel="stylesheet" href={`/index.css?v=${process.env.BUILD_ID}`} />
-          <script type="module" src={`/index.js?v=${process.env.BUILD_ID}`}></script>
+          <link
+            rel="stylesheet"
+            href={`/index.css?v=${process.env.BUILD_ID}`}
+          />
+          <script
+            type="module"
+            src={`/index.js?v=${process.env.BUILD_ID}`}
+          ></script>
         </head>
         <body>
           <header>
