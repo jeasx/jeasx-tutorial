@@ -38,6 +38,11 @@ export default {
   FASTIFY_SERVER_OPTIONS: () => ({
     // Log only errors in development to keep the console quiet.
     logger: { level: process.env.NODE_ENV === "development" ? "error" : "info" },
+    // Enable this if a reverse proxy (e.g. Caddy) terminates TLS for your app. Otherwise, the
+    // login cookie is sent without the "Secure" flag. Clients can fake the headers of a proxy,
+    // so only use it if your app can't be reached directly.
+    // See https://www.jeasx.dev/configuration#trust-proxy
+    // trustProxy: true,
   }),
 
   /** @type {() => import("@fastify/send").SendOptions} */
